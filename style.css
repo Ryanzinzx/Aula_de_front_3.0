@@ -1,0 +1,45 @@
+div{
+    border:2px solid red;
+    margin-bottom:10px;
+}
+
+div:hover {
+    color: orange;
+}
+
+
+a{
+    border: 2px solid green;
+    padding: 5px;
+}
+
+
+a:active {
+    color: pink;
+}
+
+
+a:visited {
+    color: red;
+}
+
+input:focus {
+    background-color: yellow;
+}
+
+li:first-child {
+    color: orange;
+}
+
+li:last-child {
+    color: red;
+}
+
+
+li:nth-child(3) {
+    color: green;
+}
+
+li:not(.meu-intem) {
+    color: pink;
+}
